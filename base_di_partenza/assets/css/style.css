@@ -271,6 +271,19 @@ p {
     flex-direction: row;
     gap: 20px;
   }
+  #mondo {
+    display: flex;
+    flex-direction: row;
+    padding-top: 30px;
+  }
+  #discover {
+    order: 2;
+    padding-left: 50px;
+  }
+  #articoloni {
+    order: 1;
+    padding-top: 30px;
+  }
 }
 
 #blog {
@@ -289,17 +302,4 @@ p {
   flex-direction: column;
   margin: 30px 40px;
   width: 400px;
-}
-#mondo {
-  display: flex;
-  flex-direction: row;
-  padding-top: 30px;
-}
-#discover {
-  order: 2;
-  padding-left: 50px;
-}
-#articoloni {
-  order: 1;
-  padding-top: 30px;
 }
