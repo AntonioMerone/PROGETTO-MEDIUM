@@ -1,0 +1,305 @@
+header {
+  background-color: #ffc017;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  border-bottom: 1px solid black;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid black;
+  padding: 20px;
+  flex-basis: 100%;
+  align-items: center;
+}
+
+header ul {
+  list-style-type: none;
+  display: flex;
+  flex-direction: column;
+}
+
+header a {
+  text-decoration: none;
+  color: black;
+}
+
+header ul li:nth-of-type(1) {
+  display: none;
+}
+header ul li:nth-of-type(2) {
+  display: none;
+}
+header ul li:nth-of-type(3) {
+  display: none;
+}
+
+#navButton {
+  background-color: #181918;
+  border: none;
+  color: white;
+  border-radius: 45px;
+  padding: 12px 12px;
+}
+
+header div {
+  padding: 50px 40px 35px 20px;
+}
+
+header h1 {
+  font-weight: bold;
+  font-size: 3.5em;
+  margin-bottom: 20px;
+}
+
+header p {
+  font-size: 1.2em;
+  margin-bottom: 30px;
+  color: #181918;
+}
+
+#start {
+  background-color: #181918;
+  border: none;
+  border-radius: 45px;
+  font-size: 1.5em;
+  padding: 10px 30px;
+  color: white;
+  margin-bottom: 50px;
+}
+
+svg {
+  display: none;
+}
+
+main {
+  padding: 30px 20px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+/* CARD ARTICOLI */
+
+#trending {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+#trending span {
+  margin-left: 8px;
+  font-size: 12px;
+  color: gray;
+  font-weight: bold;
+}
+
+.card {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.number {
+  font-size: 28px;
+  font-weight: bold;
+  color: lightgray;
+}
+
+.imgTonda {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+}
+
+.title {
+  margin: 2px 0;
+  font-weight: bold;
+}
+
+.dataJourney {
+  color: gray;
+  font-size: 12px;
+}
+
+/* MENU DISCOVER */
+#discover {
+  margin-top: 30px;
+  /* riga grigia */
+  border-top: 1px solid #ddd;
+  padding-top: 10px;
+}
+
+.tagBottoni {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 10px 0;
+}
+
+.tagBottoni button {
+  background: #f2f2f2;
+  border: none;
+  border-radius: 15px;
+  padding: 5px 10px;
+  font-size: 12px;
+}
+
+.link {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.link a {
+  font-size: 12px;
+  color: gray;
+  text-decoration: none;
+}
+
+#discover h3 {
+  font-size: 15px;
+  color: black;
+  font-weight: bold;
+}
+
+/* ARTICOLI DI SOTTO O BLOG */
+
+#articoloni {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.blog {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 10px;
+}
+
+.testo {
+  flex: 1;
+  margin-right: 10px;
+}
+
+.autore {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: gray;
+}
+
+.autore img {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+}
+
+h3 {
+  font-size: 16px;
+  margin: 6px 0;
+}
+
+p {
+  font-size: 13px;
+  color: gray;
+  margin: 0 0 6px;
+}
+
+.info {
+  font-size: 12px;
+  color: gray;
+  display: flex;
+  gap: 6px;
+}
+
+.foto {
+  width: 100px;
+  height: 100px;
+  border-radius: 4px;
+}
+
+/* TABLET QUERY */
+@media (min-width: 768px) {
+  main {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  #blog {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 20px;
+  }
+  #cardsss {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .card {
+    display: flex;
+    flex-direction: column;
+    margin: 30px 40px;
+    width: 200px;
+  }
+}
+
+/* MEDIA QUERY DESKTOP */
+
+@media (min-width: 1024px) {
+  main {
+    display: flex;
+    flex-wrap: wrap;
+    padding-left: 150px;
+    padding-right: 150px;
+  }
+
+  header ul li:nth-of-type(1),
+  header ul li:nth-of-type(2),
+  header ul li:nth-of-type(3) {
+    display: list-item;
+  }
+  header ul {
+    flex-direction: row;
+    gap: 20px;
+  }
+}
+
+#blog {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 20px;
+}
+#cardsss {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  margin: 30px 40px;
+  width: 400px;
+}
+#mondo {
+  display: flex;
+  flex-direction: row;
+  padding-top: 30px;
+}
+#discover {
+  order: 2;
+  padding-left: 50px;
+}
+#articoloni {
+  order: 1;
+  padding-top: 30px;
+}
